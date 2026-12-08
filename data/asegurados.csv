@@ -1,0 +1,7 @@
+asegurado_id,nombre_completo,fecha_nacimiento,sexo,fumador,estado
+1,María Fernanda López García,1981-05-10,F,NO,ACTIVO
+2,Jorge Alberto Ramírez Soto,1981-01-15,M,NO,ACTIVO
+3,Lucía Elena Torres Mendoza,1971-04-20,F,NO,ACTIVO
+4,Roberto Carlos Vega Hernández,1971-02-10,M,SI,ACTIVO
+5,Carmen Alicia Ruiz Navarro,1960-11-30,F,NO,ACTIVO
+6,Diego Alejandro Morales Paz,1991-05-05,M,NO,ACTIVO
