@@ -69,7 +69,7 @@ CALL SP_PagarSiniestro(4, 1000000.00);
 | Siniestros reclamados | $4,300,000 MXN |
 | Siniestros pagados | $1,300,000 MXN |
 
-Ejemplos de prima y reserva, con `i = 5%`: una póliza de vida entera a los 35 años por $1,000,000 tiene `A_35 = 0.1452`, `ä_35 = 17.9515` y prima anual de **$8,086.55**; a los 10 años (45 años) su reserva es **$85,393.61**. Una póliza dotal mixto a 20 años a los 45 años por $1,000,000 tiene prima anual de **$31,785.80** y a los 10 años su reserva es **$378,017.86**. Todos los valores están en [`verificacion/resultados.md`](verificacion/resultados.md) y en `data/primas_reservas.csv`, con los factores usados para que se puedan replicar.
+Ejemplos de prima y reserva, con `i = 5%`: una póliza de vida entera a los 35 años por $1,000,000 tiene `A_35 = 0.1452`, `ä_35 = 17.9515` y prima anual de **$8,086.55**; a los 10 años (45 años) su reserva es **$85,393.61**. Una póliza dotal mixto a 20 años a los 45 años por $1,000,000 tiene prima anual de **$31,785.80** y a los 10 años su reserva es **$378,017.86**. Todos los valores están en [`verification/resultados.md`](verificacion/resultados.md) y en `data/primas_reservas.csv`, con los factores usados para que se puedan replicar.
 
 ## Diseño (resumen)
 
